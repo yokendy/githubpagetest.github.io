@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Florería del Alma - Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Enlace de salto para accesibilidad -->
+    <a href="#contenido" class="skip-link">Saltar al contenido principal</a>
+
+    <!-- Encabezado -->
+    <header>
+        <div class="logo">Flores del Alma</div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#catalogo">Catálogo</a></li>
+                <li><a href="#testimonio">Testimonios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main id="contenido">
+
+        <!-- Sección Hero -->
+        <section id="inicio">
+            <h1>Flores frescas para cada ocasión</h1>
+            <p>Entrega rápida y segura en tu ciudad.</p>
+            <button>Haz tu pedido hoy</button>
+        </section>
+
+        <!-- Catálogo -->
+        <section id="catalogo">
+            <h2>Arreglos destacados</h2>
+            <article>
+                <img src="imagen/pexels-malaydi-8919497.jpg" alt="Ramo de cumpleaños">
+                <h3>Ramo de cumpleaños</h3>
+            </article>
+            <article>
+                <img src="imagen/pexels-pauline-raw-131148428-10394895.jpg" alt="Ramo de aniversario">
+                <h3>Ramo de aniversario</h3>
+            </article>
+            <article>
+                <img src="imagen/pexels-tr-n-m-nh-d-c-1727782-3290298.jpg" alt="Ramo especial">
+                <h3>Ramo especial</h3>
+            </article>
+        </section>
+
+        <!-- Testimonios -->
+        <section id="testimonio">
+            <h2>Lo que dicen nuestros clientes</h2>
+            <blockquote>
+                <p>"El servicio fue excelente, las flores llegaron hermosas."</p>
+                <cite>- Ana G.</cite>
+            </blockquote>
+            <blockquote>
+                <p>"Sorprendí a mi madre en su cumpleaños y quedó feliz."</p>
+                <cite>- Pedro R.</cite>
+            </blockquote>
+        </section>
+
+        <!-- Contacto -->
+        <section id="contacto">
+            <h2>Contáctanos</h2>
+            <form>
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="correo">Correo</label>
+                <input type="email" id="correo" name="correo" required>
+
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" required></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>&copy; 2025 Flores del Alma. Todos los derechos reservados.</p>
+        <p>Síguenos en:
+            <a href="#">Instagram</a> |
+            <a href="#">Facebook</a> |
+            <a href="#">WhatsApp</a>
+        </p>
+    </footer>
+</body>
+</html>

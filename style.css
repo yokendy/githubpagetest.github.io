@@ -1,0 +1,236 @@
+/* =========================
+    VARIABLES CSS
+========================= */
+:root {
+    /* Colores principales */
+    --color-primary: #4CAF50; /* Verde vibrante */
+    --color-primary-dark: #388E3C; /* Verde oscuro */
+    --color-primary-light: #C8E6C9; /* Verde claro */
+    --color-background: #FFFFFF; /* Blanco */
+    --color-surface: #F9F9F9; /* Fondo claro */
+    --color-text: #333333; /* Gris oscuro */
+
+    /* Fuentes y espacios */
+    --font-primary: Arial, sans-serif;
+    --space-xs: 0.25rem;
+    --space-sm: 0.5rem;
+    --space-md: 1rem;
+    --space-lg: 2rem;
+    --space-xl: 4rem;
+
+    /* Bordes y sombras */
+    --border-radius: 0.25rem;
+    --border-radius-lg: 0.5rem;
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1);
+    --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* =========================
+    RESET
+========================= */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    line-height: 1.5;
+    font-family: var(--font-primary);
+    font-size: 1rem;
+    color: var(--color-text);
+    background-color: var(--color-background);
+}
+
+/* =========================
+    TIPOGRAFÍA
+========================= */
+h1, h2, h3 {
+    font-weight: bold;
+    margin-bottom: var(--space-md);
+}
+
+/* =========================
+    HEADER
+========================= */
+header {
+    position: sticky;
+    top: 0;
+    background-color: var(--color-primary);
+    color: white;
+    padding: var(--space-sm) var(--space-md);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: var(--shadow-sm);
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: var(--space-md);
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header nav a:hover {
+    color: var(--color-primary-light);
+}
+
+/* =========================
+    SKIP LINK
+========================= */
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: var(--space-sm);
+    background: var(--color-primary);
+    color: white;
+    padding: var(--space-xs) var(--space-sm);
+    text-decoration: none;
+    z-index: 100;
+    border-radius: var(--border-radius);
+    transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+    top: var(--space-sm);
+}
+
+/* =========================
+    HERO
+========================= */
+#inicio {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-md);
+    padding: var(--space-xl) var(--space-md);
+    background: var(--color-surface);
+    text-align: center;
+}
+
+#inicio button {
+    background: var(--color-primary-dark);
+    color: white;
+    border: none;
+    padding: var(--space-sm) var(--space-md);
+    border-radius: var(--border-radius);
+    cursor: pointer;
+}
+
+#inicio button:hover {
+    background: var(--color-primary);
+}
+
+/* =========================
+    CATÁLOGO
+========================= */
+#catalogo {
+    padding: var(--space-xl) var(--space-md);
+    background: var(--color-background);
+}
+
+#catalogo article {
+    text-align: center;
+    margin-bottom: var(--space-lg);
+}
+
+#catalogo img {
+    width: 100%;
+    max-width: 300px;
+    border-radius: var(--border-radius-lg);
+}
+
+/* =========================
+    TESTIMONIOS
+========================= */
+#testimonio {
+    background: var(--color-surface);
+    padding: var(--space-xl) var(--space-md);
+    text-align: center;
+}
+
+blockquote {
+    margin-bottom: var(--space-md);
+    font-style: italic;
+}
+
+/* =========================
+    FORMULARIO
+========================= */
+#contacto {
+    padding: var(--space-xl) var(--space-md);
+}
+
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+label {
+    font-weight: bold;
+}
+
+input, textarea {
+    padding: var(--space-sm);
+    border: 2px solid var(--color-primary-light);
+    border-radius: var(--border-radius);
+    transition: border-color 0.3s ease;
+}
+
+input:focus, textarea:focus {
+    border-color: var(--color-primary);
+    outline: none;
+}
+
+button[type="submit"] {
+    background-color: var(--color-primary-dark);
+    color: white;
+    border: none;
+    border-radius: var(--border-radius);
+    padding: var(--space-sm) var(--space-md);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: var(--color-primary);
+}
+
+/* =========================
+    FOOTER FLEXIBLE
+========================= */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+footer {
+    background-color: var(--color-primary-dark);
+    color: white;
+    text-align: center;
+    padding: var(--space-md);
+}
+
+footer a {
+    color: white;
+    text-decoration: underline;
+    margin: 0 var(--space-xs);
+}
